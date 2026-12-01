@@ -28,25 +28,27 @@ Token 输入框会遮蔽内容，但 PicGo 配置文件可能保存明文。不�
 
 ### 桌面版（推荐）
 
+**从 npm 安装：** 在 PicGo 左侧点「插件」，搜索 `lskypro-plus`，找到 `picgo-plugin-lskypro-plus` 后点击安装。
+
 **有源码：** PicGo 2.3.0+ 可在「插件设置」选择「导入本地插件」，并选中包含 `package.json` 的 `picgo-plugin-lskypro-plus` 文件夹，不要选外层工作区或旧插件目录。参见 [PicGo 本地插件测试说明](https://docs.picgo.app/zh/core/dev-guide/deploy#gui%E6%8F%92%E4%BB%B6)。
 
-**有 `.tgz` 安装包（Windows）：** 将 `install-picgo.bat` 和 `picgo-plugin-lskypro-plus-0.3.0.tgz` 放在同一文件夹，从系统托盘完全退出 PicGo，再双击 `install-picgo.bat`。两个文件可以一起移动，不用改路径。脚本需要已安装 Node.js 和 npm，并且能从 `PATH` 找到 `npm.cmd`。
+**有 `.tgz` 安装包（Windows）：** 将 `install-picgo.bat` 和 `picgo-plugin-lskypro-plus-0.3.1.tgz` 放在同一文件夹，从系统托盘完全退出 PicGo，再双击 `install-picgo.bat`。两个文件可以一起移动，不用改路径。脚本需要已安装 Node.js 和 npm，并且能从 `PATH` 找到 `npm.cmd`。
 
 如果 PicGo 尚未初始化，请先打开一次 PicGo，再从系统托盘完全退出。看到安装成功的提示后，重启 PicGo，在「图床设置」找到 **兰空图床 Pro+（付费版 API v2）**。覆盖安装同名插件不需要重新填写配置。
 
 ### CLI
 
-先运行一次 `picgo -h` 初始化 CLI，然后在 **CLI 的配置目录**安装本地包。PowerShell 示例：
+安装了 PicGo CLI 后，可直接从 npm 安装插件：`picgo install lskypro-plus`。也可以在 **CLI 的配置目录**安装本地包。PowerShell 示例：
 
 ```powershell
 Set-Location "$HOME\.picgo"
-npm.cmd install "D:\picgo-plugin-lskypro-plus\picgo-plugin-lskypro-plus-0.3.0.tgz"
+npm.cmd install "D:\picgo-plugin-lskypro-plus\picgo-plugin-lskypro-plus-0.3.1.tgz"
 picgo set uploader lskypro-plus
 picgo use uploader lskypro-plus
 picgo upload "D:\path\to\test.png"
 ```
 
-如果用 `picgo -c` 指定了配置文件，包要安装到该配置文件所在的目录，配置和上传命令也要使用同一个 `-c`。这个包未发布到 npm，不要用 `picgo install lskypro-plus` 安装。
+如果用 `picgo -c` 指定了配置文件，本地包要安装到该配置文件所在的目录，配置和上传命令也要使用同一个 `-c`。
 
 ## 接口与排查
 
@@ -62,4 +64,4 @@ picgo upload "D:\path\to\test.png"
 
 插件为 CommonJS，无运行时依赖，不需要编译。在插件目录中用 Node.js 18+ 运行 `npm test`，用 `npm pack` 生成本地安装包。该安装包只包含入口、`package.json`、README 和 LICENSE。
 
-实现参考 [picgo-plugin-lankong](https://github.com/hellodk34/picgo-plugin-lankong) 的 PicGo 上传器结构和付费版适配。保留原项目的 [MIT 许可与版权声明](./LICENSE)。
+实现参考 [picgo-plugin-lankong](https://github.com/hellodk34/picgo-plugin-lankong) 的 PicGo 上传器结构和付费版适配。保留原项目的 [MIT 许可与版权声明](./LICENSE)。源码和更新见 [GitHub 仓库](https://github.com/xinhaihai/picgo-plugin-lskypro-plus)。

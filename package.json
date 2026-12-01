@@ -1,8 +1,16 @@
 {
   "name": "picgo-plugin-lskypro-plus",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "PicGo 上传插件，仅支持兰空图床付费版 Lsky Pro+ API v2",
-  "author": { "name": "PicGo Lsky Pro+ Plugin Contributors" },
+  "author": { "name": "xinhaihai" },
+  "homepage": "https://github.com/xinhaihai/picgo-plugin-lskypro-plus#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xinhaihai/picgo-plugin-lskypro-plus.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xinhaihai/picgo-plugin-lskypro-plus/issues"
+  },
   "main": "index.js",
   "files": ["index.js", "README.md", "LICENSE"],
   "keywords": ["picgo", "picgo-plugin", "picgo-gui-plugin", "lsky-pro-plus"],

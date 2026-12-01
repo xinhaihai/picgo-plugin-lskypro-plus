@@ -1,11 +1,11 @@
 @echo off
 setlocal EnableExtensions DisableDelayedExpansion
 
-set "PACKAGE=%~dp0picgo-plugin-lskypro-plus-0.3.0.tgz"
+set "PACKAGE=%~dp0picgo-plugin-lskypro-plus-0.3.1.tgz"
 set "PICGO_DIR=%APPDATA%\picgo"
 
 if not exist "%PACKAGE%" (
-    echo ERROR: Keep this BAT file next to picgo-plugin-lskypro-plus-0.3.0.tgz.
+    echo ERROR: Keep this BAT file next to picgo-plugin-lskypro-plus-0.3.1.tgz.
     pause
     exit /b 1
 )
