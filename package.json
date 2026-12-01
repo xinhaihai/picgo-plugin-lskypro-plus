@@ -1,0 +1,13 @@
+{
+  "name": "picgo-plugin-lskypro-plus",
+  "version": "0.3.0",
+  "description": "PicGo 上传插件，仅支持兰空图床付费版 Lsky Pro+ API v2",
+  "author": { "name": "PicGo Lsky Pro+ Plugin Contributors" },
+  "main": "index.js",
+  "files": ["index.js", "README.md", "LICENSE"],
+  "keywords": ["picgo", "picgo-plugin", "picgo-gui-plugin", "lsky-pro-plus"],
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}
